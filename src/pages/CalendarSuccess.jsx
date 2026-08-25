@@ -10,7 +10,7 @@ const CalendarSuccess = () => {
       <div className="alert alert-warning mt-4" role="alert">
         <strong>Beta Feature:</strong> The "Add to Google Calendar" functionality is currently in beta.
         You must be on our Google Cloud whitelist for this feature to work.
-        Please contact <a href="mailto:james.william.wallace@gmail.com" className="alert-link">james.william.wallace@gmail.com</a> for details.
+        Please contact <a href="mailto:hello@jameswallace.tech" className="alert-link">hello@jameswallace.tech</a> for details.
       </div>
       <Link to="/" className="btn btn-primary mt-3">
         Return to Home

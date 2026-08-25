@@ -29,7 +29,7 @@ const EventCard = ({ event, onSignUpSuccess }) => {
 
   const handleAddToCalendar = () => {
     const proceed = window.confirm(
-      'Beta Feature: The "Add to Google Calendar" functionality is currently in beta. You must be on our Google Cloud whitelist for this feature to work. Please contact james.william.wallace@gmail.com for details. Do you want to proceed?'
+      'Beta Feature: The "Add to Google Calendar" functionality is currently in beta. You must be on our Google Cloud whitelist for this feature to work. Please contact hello@jameswallace.tech for details. Do you want to proceed?'
     );
     if (proceed) {
       window.location.href = '/api/calendar/auth';
